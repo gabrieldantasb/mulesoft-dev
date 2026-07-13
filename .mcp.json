@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "anypoint-platform": {
+      "comment": "PLACEHOLDER — no MCP server command is configured yet. Fill in `command`/`args` once you've chosen (or built) a server that wraps the Anypoint Platform APIs (Runtime Manager, Exchange, Monitoring). Do not commit real client secrets here; use env var references as shown.",
+      "command": "REPLACE_ME",
+      "args": [],
+      "env": {
+        "ANYPOINT_CLIENT_ID": "${ANYPOINT_CLIENT_ID}",
+        "ANYPOINT_CLIENT_SECRET": "${ANYPOINT_CLIENT_SECRET}",
+        "ANYPOINT_ORG_ID": "${ANYPOINT_ORG_ID}"
+      }
+    }
+  }
+}

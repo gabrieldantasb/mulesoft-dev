@@ -1,0 +1,10 @@
+{
+  "name": "mulesoft-dev",
+  "description": "Tooling for MuleSoft/Anypoint Platform development: DataWeave, Mule 4 flows, MUnit testing, and API-led connectivity.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gabriel Dantas",
+    "email": "gdantas4009@gmail.com"
+  },
+  "keywords": ["mulesoft", "anypoint", "dataweave", "mule4", "munit", "api-led-connectivity"]
+}
